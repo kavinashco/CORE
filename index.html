@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChoreoCore™ — Enterprise UI Choreography Engine</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-motion-profile="guided">
+
+  <!-- Top Enterprise Navigation & Live Telemetry Bar -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"></div>
+      <div>
+        <span class="brand-name">ChoreoCore<span class="badge">v1.0 Open Source</span></span>
+        <span class="brand-sub">Spatial &amp; Intent-Driven UI Choreography Engine</span>
+      </div>
+    </div>
+
+    <div class="controls-bar">
+      <div class="profile-switcher" role="group" aria-label="Choreography Velocity Profile">
+        <button class="pill active" data-set-profile="guided">Guided Flow</button>
+        <button class="pill" data-set-profile="snappy">Executive (Snappy)</button>
+        <button class="pill" data-set-profile="reduced">Accessible (Reduced)</button>
+      </div>
+
+      <button id="cmd-trigger" class="cmd-btn" title="Open Command Choreography (Ctrl+K)">
+        <span>Command Palette</span>
+        <kbd>Ctrl + K</kbd>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Pitch / Value Proposition Hero -->
+    <section class="hero" data-choreo-stagger>
+      <div class="hero-copy">
+        <span class="eyebrow">WEB SUMMIT ARCHITECTURE SHOWCASE</span>
+        <h1>Interfaces shouldn't teleport.<br />They should <span class="gradient-text">choreograph</span>.</h1>
+        <p>
+          A zero-dependency, GPU-accelerated choreography layer solving <strong>context loss</strong>,
+          <strong>cognitive overload</strong>, and <strong>motion accessibility</strong> for enterprise web apps.
+        </p>
+      </div>
+
+      <!-- Real-time Engine Telemetry HUD -->
+      <aside class="telemetry-hud" aria-live="polite">
+        <div class="hud-header">
+          <span class="status-dot"></span>
+          <span>CHOREOGRAPHY TELEMETRY</span>
+          <span id="hud-profile-label" class="hud-tag">GUIDED • 420ms</span>
+        </div>
+        <ul id="telemetry-log" class="telemetry-log">
+          <li>Engine initialized on GPU compositor layer.</li>
+        </ul>
+      </aside>
+    </section>
+
+    <!-- Interactive Workspace: Solving Context Loss & Cognitive Overload -->
+    <section class="workspace-wrapper">
+      <div class="workspace-header">
+        <div>
+          <h2>Interactive Enterprise Stage</h2>
+          <p class="muted">Click any KPI node to experience <strong>FLIP Spatial Continuity</strong> &amp; <strong>Peripheral Dimming</strong>.</p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Workspace Domain Filter">
+          <button class="tab active" data-filter="all">All Operations</button>
+          <button class="tab" data-filter="revenue">Finance</button>
+          <button class="tab" data-filter="infra">Infrastructure</button>
+        </div>
+      </div>
+
+      <!-- Bento Grid Stage -->
+      <div id="workspace-stage" class="workspace-stage">
+        <div id="bento-grid" class="bento-grid">
+
+          <article class="kpi-card" tabindex="0" data-choreo-card="revenue" data-category="revenue"
+            data-title="Global Revenue Pipeline"
+            data-metric="$48.2M"
+            data-delta="+18.4% YoY"
+            data-insight="Enterprise annual recurring contracts expanded across EMEA & APAC regions following self-serve onboarding."
+            data-actions="Export Board Deck,Forecast Q4,Audit Deals">
+            <div class="card-top">
+              <span class="card-tag">FINANCE</span>
+              <span class="delta positive">+18.4%</span>
+            </div>
+            <h3>Global Revenue Pipeline</h3>
+            <div class="metric-value">$48.2M</div>
+            <p class="card-hint">Click to choreograph deep-dive &rarr;</p>
+          </article>
+
+          <article class="kpi-card" tabindex="0" data-choreo-card="latency" data-category="infra"
+            data-title="Global Edge SLA &amp; Latency"
+            data-metric="14.2 ms"
+            data-delta="99.998% Uptime"
+            data-insight="Zero-layout-thrash edge routing reduced P99 latency by 41% across 34 global regions."
+            data-actions="Inspect Edge Nodes,View P99 Trace,Run Failover Test">
+            <div class="card-top">
+              <span class="card-tag">INFRASTRUCTURE</span>
+              <span class="delta positive">99.998%</span>
+            </div>
+            <h3>Global Edge SLA &amp; Latency</h3>
+            <div class="metric-value">14.2 ms</div>
+            <p class="card-hint">Click to choreograph deep-dive &rarr;</p>
+          </article>
+
+          <article class="kpi-card" tabindex="0" data-choreo-card="adoption" data-category="revenue"
+            data-title="Active Enterprise Seats"
+            data-metric="1.42M"
+            data-delta="+312k Active"
+            data-insight="Task completion speed improved by 27% after deploying intent-based focus choreography."
+            data-actions="Cohort Analysis,Retention Curve,Invite Workspace">
+            <div class="card-top">
+              <span class="card-tag">ADOPTION</span>
+              <span class="delta positive">+27% Speed</span>
+            </div>
+            <h3>Active Enterprise Seats</h3>
+            <div class="metric-value">1.42M</div>
+            <p class="card-hint">Click to choreograph deep-dive &rarr;</p>
+          </article>
+
+          <article class="kpi-card" tabindex="0" data-choreo-card="security" data-category="infra"
+            data-title="Zero-Trust Threat Shield"
+            data-metric="0 Breaches"
+            data-delta="14,209 Blocked"
+            data-insight="Automated anomaly quarantine isolated suspicious session tokens in under 80 milliseconds."
+            data-actions="Security Audit Log,Rotate Keys,Policy Rules">
+            <div class="card-top">
+              <span class="card-tag">SECURITY</span>
+              <span class="delta neutral">SOC2 Type II</span>
+            </div>
+            <h3>Zero-Trust Threat Shield</h3>
+            <div class="metric-value">0 Breaches</div>
+            <p class="card-hint">Click to choreograph deep-dive &rarr;</p>
+          </article>
+
+        </div>
+
+        <!-- Expanded Detail Stage (Target for FLIP Morphing) -->
+        <div id="detail-stage" class="detail-stage" hidden role="dialog" aria-modal="true" aria-labelledby="stage-title">
+          <div class="stage-header">
+            <div>
+              <span id="stage-tag" class="card-tag">DOMAIN</span>
+              <h2 id="stage-title">Detail Title</h2>
+            </div>
+            <button id="close-stage" class="close-btn" aria-label="Return to Grid (Esc)">
+              Return to Grid <kbd>Esc</kbd>
+            </button>
+          </div>
+
+          <div class="stage-body">
+            <div class="stage-kpi-hero">
+              <div id="stage-metric" class="stage-metric">$0</div>
+              <div id="stage-delta" class="delta positive">+0%</div>
+            </div>
+            <p id="stage-insight" class="stage-insight"></p>
+
+            <!-- Simulated Live SVG Trend Visualization -->
+            <div class="chart-box">
+              <div class="chart-label">Real-Time Performance Trajectory (GPU Composited)</div>
+              <svg viewBox="0 0 600 120" class="sparkline" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#6366f1" stop-opacity="0.45" />
+                    <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <path d="M0,95 C80,88 120,40 200,55 C280,70 340,20 430,30 C500,38 550,12 600,8 L600,120 L0,120 Z" fill="url(#areaGrad)" />
+                <path d="M0,95 C80,88 120,40 200,55 C280,70 340,20 430,30 C500,38 550,12 600,8" fill="none" stroke="#818cf8" stroke-width="3" />
+              </svg>
+            </div>
+
+            <div class="stage-actions" id="stage-actions"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Developer Adoption Section -->
+    <section class="dev-section">
+      <div class="dev-card">
+        <h3>Drop-In Architecture for Any Stack</h3>
+        <p class="muted">Zero dependencies. Works with React, Vue, Angular, or Vanilla HTML. Automatically honors OS <code>prefers-reduced-motion</code>.</p>
+        <pre><code>const engine = new ChoreoEngine({
+  profile: 'guided',        // 'guided' | 'snappy' | 'reduced'
+  respectReducedMotion: true,
+  onEvent: (log) => telemetry.push(log)
+});
+
+engine.flipTransition(sourceCard, detailStage);</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <!-- Command Palette Modal (Intent-Driven Navigation) -->
+  <div id="cmd-overlay" class="cmd-overlay" hidden>
+    <div class="cmd-palette" role="dialog" aria-modal="true" aria-label="Command Choreography">
+      <input id="cmd-input" type="text" placeholder="Type a command or jump to metric (e.g. 'Revenue', 'Snappy', 'Security')..." autocomplete="off" />
+      <ul id="cmd-list" class="cmd-list"></ul>
+    </div>
+  </div>
+
+  <script src="choreo-core.js"></script>
+</body>
+</html>
